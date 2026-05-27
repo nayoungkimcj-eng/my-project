@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gws": {
+      "command": "C:\\Users\\김나영\\AppData\\Roaming\\npm\\gws.cmd",
+      "args": ["mcp", "-s", "gmail,calendar,drive,sheets,docs"]
+    }
+  }
+}

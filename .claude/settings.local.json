@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.anthropic.com)",
+      "PowerShell(New-Item *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\김나영\\\\Desktop\\\\workspace\\\\.claude\\\\skills\" -Force | ForEach-Object { Write-Output $_.FullName })",
+      "Skill(lunch-menu)",
+      "PowerShell(npm *)",
+      "PowerShell(gws *)",
+      "PowerShell(gcloud --version 2>$null; if \\(-not $?\\) { \"gcloud not installed\" })",
+      "PowerShell(winget install *)",
+      "PowerShell(pip *)",
+      "PowerShell(python3 --version; python3 -m pip --version)",
+      "PowerShell(& \"C:\\\\Users\\\\김나영\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\python.exe\" --version)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); gcloud --version)",
+      "PowerShell(gcloud auth list *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); python --version)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\김나영\\\\AppData\\\\Local\\\\Google\\\\Cloud SDK\" -Filter \"gcloud.cmd\" -Recurse | ForEach-Object { $_.FullName })",
+      "PowerShell(Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"& 'C:\\\\Users\\\\김나영\\\\AppData\\\\Local\\\\Google\\\\Cloud SDK\\\\google-cloud-sdk\\\\bin\\\\gcloud.cmd' auth login\")",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); & 'C:\\\\Users\\\\김나영\\\\AppData\\\\Local\\\\Google\\\\Cloud SDK\\\\google-cloud-sdk\\\\bin\\\\gcloud.cmd' auth list)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); & 'C:\\\\Users\\\\김나영\\\\AppData\\\\Local\\\\Google\\\\Cloud SDK\\\\google-cloud-sdk\\\\bin\\\\gcloud.cmd' projects create claude-workspace-2026 --name=\"Claude Workspace\" 2>&1)",
+      "PowerShell(Start-Process \"https://console.developers.google.com/terms/calendar?project=claude-workspace-ny-5449\")",
+      "PowerShell(Start-Process cmd -ArgumentList \"/k\", \"C:\\\\Users\\\\김나영\\\\AppData\\\\Roaming\\\\npm\\\\gws.cmd auth setup --project claude-workspace-ny-5449\")",
+      "PowerShell(Start-Process \"https://console.cloud.google.com/apis/credentials/consent?project=claude-workspace-ny-5449\")",
+      "PowerShell(Start-Process \"https://console.cloud.google.com/apis/credentials?project=claude-workspace-ny-5449\")",
+      "PowerShell(Start-Process \"msedge\" -ArgumentList \"https://console.cloud.google.com/auth/clients?project=claude-workspace-ny-5449\")",
+      "PowerShell(Start-Process cmd -ArgumentList \"/k\", $cmd)",
+      "PowerShell($cmd = \"C:\\\\Users\\\\�質��\\\\AppData\\\\Roaming\\\\npm\\\\gws.cmd auth login\")",
+      "PowerShell(Start-Process \"msedge\" -ArgumentList \"https://accounts.google.com/o/oauth2/auth?scope=https://www.googleapis.com/auth/drive%20https://www.googleapis.com/auth/spreadsheets%20https://www.googleapis.com/auth/gmail.modify%20https://www.googleapis.com/auth/calendar%20https://www.googleapis.com/auth/documents%20https://www.googleapis.com/auth/presentations%20https://www.googleapis.com/auth/tasks%20openid%20https://www.googleapis.com/auth/userinfo.email%20https://www.googleapis.com/auth/userinfo.profile&access_type=offline&redirect_uri=http://localhost:58675&response_type=code&client_id=281325657718-1ch2opspq7ijf5higp0rm6g6h8p30ppm.apps.googleusercontent.com&prompt=select_account+consent\")",
+      "PowerShell(Start-Process \"msedge\" -ArgumentList \"https://console.cloud.google.com/auth/audience?project=claude-workspace-ny-5449\")",
+      "PowerShell(gws drive files list --params $params --format table 2>&1)",
+      "PowerShell($params = '{\"q\": \"name contains ''����''\", \"fields\": \"files\\(id,name,createdTime,modifiedTime,mimeType\\)\", \"pageSize\": 30}')",
+      "PowerShell(gws drive files list --params $json --format table 2>&1)",
+      "PowerShell($json = '{\"pageSize\": 50, \"fields\": \"files\\(id,name,createdTime,modifiedTime,mimeType\\)\"}')",
+      "PowerShell($json = \"{`\"pageSize`\": 50, `\"fields`\": `\"files\\(id,name,createdTime,modifiedTime,mimeType\\)`\"}\")",
+      "PowerShell(cmd /c \"gws sheets spreadsheets values get --params `\"{`\\\\`\"spreadsheetId`\\\\`\":`\\\\`\"1A4hzdIBOxSuF8RyhoJxdXFVzZAV1ilW23r0ZE2Ghevw`\\\\`\",`\\\\`\"range`\\\\`\":`\\\\`\"A1:Z100`\\\\`\"}`\" --format json\" 2>&1 | Select-Object -First 60)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "gws"
+  ]
+}
